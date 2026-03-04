@@ -1,0 +1,1808 @@
+{
+  "1333138X": {
+    "03/29/24": {
+      "Shipping plan": 4090,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 4200,
+      "Number of boxes converted": 1,
+      "Storage place conversion": 1,
+      "Over- or under-occupation of storage space": -0.20
+    },
+    "03/30/24": {
+      "Shipping plan": 0,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 110,
+      "Number of boxes converted": 1,
+      "Storage place conversion": 1,
+      "Over- or under-occupation of storage space": -0.20
+    },
+    "03/31/24": {
+      "Shipping plan": 0,
+      "Devan Project": 0,
+      "Incoming plan": 24150,
+      "Inventory": 24260,
+      "Number of boxes converted": 70,
+      "Storage place conversion": 42,
+      "Over- or under-occupation of storage space": 40.80
+    },
+    "04/01/24": {
+      "Shipping plan": 4782,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 19478,
+      "Number of boxes converted": 56,
+      "Storage place conversion": 34,
+      "Over- or under-occupation of storage space": 32.80
+    },
+    "04/02/24": {
+      "Shipping plan": 4780,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 14698,
+      "Number of boxes converted": 42,
+      "Storage place conversion": 26,
+      "Over- or under-occupation of storage space": 24.80
+    },
+    "04/03/24": {
+      "Shipping plan": 4780,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 9918,
+      "Number of boxes converted": 29,
+      "Storage place conversion": 18,
+      "Over- or under-occupation of storage space": 16.80
+    },
+    "04/04/24": {
+      "Shipping plan": 4780,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 5138,
+      "Number of boxes converted": 15,
+      "Storage place conversion": 9,
+      "Over- or under-occupation of storage space": 7.80
+    },
+    "04/05/24": {
+      "Shipping plan": 4780,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 358,
+      "Number of boxes converted": 2,
+      "Storage place conversion": 2,
+      "Over- or under-occupation of storage space": 0.80
+    },
+    "04/06/24": {
+      "Shipping plan": 0,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 358,
+      "Number of boxes converted": 2,
+      "Storage place conversion": 2,
+      "Over- or under-occupation of storage space": 0.80
+    },
+    "04/07/24": {
+      "Shipping plan": 0,
+      "Devan Project": 0,
+      "Incoming plan": 24150,
+      "Inventory": 24508,
+      "Number of boxes converted": 71,
+      "Storage place conversion": 43,
+      "Over- or under-occupation of storage space": 41.80
+    },
+    "04/08/24": {
+      "Shipping plan": 4782,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 19726,
+      "Number of boxes converted": 57,
+      "Storage place conversion": 35,
+      "Over- or under-occupation of storage space": 33.80
+    },
+    "04/09/24": {
+      "Shipping plan": 4780,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 14946,
+      "Number of boxes converted": 43,
+      "Storage place conversion": 26,
+      "Over- or under-occupation of storage space": 24.80
+    },
+    "04/10/24": {
+      "Shipping plan": 4780,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 10166,
+      "Number of boxes converted": 30,
+      "Storage place conversion": 18,
+      "Over- or under-occupation of storage space": 16.80
+    },
+    "04/11/24": {
+      "Shipping plan": 4780,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 5386,
+      "Number of boxes converted": 16,
+      "Storage place conversion": 10,
+      "Over- or under-occupation of storage space": 8.80
+    },
+    "04/12/24": {
+      "Shipping plan": 4780,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 606,
+      "Number of boxes converted": 2,
+      "Storage place conversion": 2,
+      "Over- or under-occupation of storage space": 0.80
+    },
+    "04/13/24": {
+      "Shipping plan": 0,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 606,
+      "Number of boxes converted": 2,
+      "Storage place conversion": 2,
+      "Over- or under-occupation of storage space": 0.80
+    },
+    "04/14/24": {
+      "Shipping plan": 0,
+      "Devan Project": 0,
+      "Incoming plan": 20650,
+      "Inventory": 21256,
+      "Number of boxes converted": 61,
+      "Storage place conversion": 37,
+      "Over- or under-occupation of storage space": 35.80
+    },
+    "04/15/24": {
+      "Shipping plan": 4782,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 16474,
+      "Number of boxes converted": 48,
+      "Storage place conversion": 29,
+      "Over- or under-occupation of storage space": 27.80
+    },
+    "04/16/24": {
+      "Shipping plan": 4780,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 11694,
+      "Number of boxes converted": 34,
+      "Storage place conversion": 21,
+      "Over- or under-occupation of storage space": 19.80
+    },
+    "04/17/24": {
+      "Shipping plan": 4780,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 6914,
+      "Number of boxes converted": 20,
+      "Storage place conversion": 12,
+      "Over- or under-occupation of storage space": 10.80
+    },
+    "04/18/24": {
+      "Shipping plan": 4780,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 2134,
+      "Number of boxes converted": 7,
+      "Storage place conversion": 5,
+      "Over- or under-occupation of storage space": 3.80
+    },
+    "04/19/24": {
+      "Shipping plan": 4780,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": -2646,
+      "Number of boxes converted": 0,
+      "Storage place conversion": 0,
+      "Over- or under-occupation of storage space": -1.20
+    },
+    "04/20/24": {
+      "Shipping plan": 0,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": -2646,
+      "Number of boxes converted": 0,
+      "Storage place conversion": 0,
+      "Over- or under-occupation of storage space": -1.20
+    },
+    "04/21/24": {
+      "Shipping plan": 0,
+      "Devan Project": 0,
+      "Incoming plan": 22750,
+      "Inventory": 20104,
+      "Number of boxes converted": 58,
+      "Storage place conversion": 35,
+      "Over- or under-occupation of storage space": 33.80
+    },
+    "04/22/24": {
+      "Shipping plan": 4782,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 15322,
+      "Number of boxes converted": 44,
+      "Storage place conversion": 27,
+      "Over- or under-occupation of storage space": 25.80
+    },
+    "04/23/24": {
+      "Shipping plan": 4780,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 10542,
+      "Number of boxes converted": 31,
+      "Storage place conversion": 19,
+      "Over- or under-occupation of storage space": 17.80
+    },
+    "04/24/24": {
+      "Shipping plan": 4780,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 5762,
+      "Number of boxes converted": 17,
+      "Storage place conversion": 11,
+      "Over- or under-occupation of storage space": 9.80
+    },
+    "04/25/24": {
+      "Shipping plan": 4780,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 982,
+      "Number of boxes converted": 3,
+      "Storage place conversion": 2,
+      "Over- or under-occupation of storage space": 0.80
+    },
+    "04/26/24": {
+      "Shipping plan": 4780,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": -3798,
+      "Number of boxes converted": 0,
+      "Storage place conversion": 0,
+      "Over- or under-occupation of storage space": -1.20
+    },
+    "04/27/24": {
+      "Shipping plan": 0,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": -3798,
+      "Number of boxes converted": 0,
+      "Storage place conversion": 0,
+      "Over- or under-occupation of storage space": -1.20
+    },
+    "04/28/24": {
+      "Shipping plan": 0,
+      "Devan Project": 0,
+      "Incoming plan": 22750,
+      "Inventory": 18952,
+      "Number of boxes converted": 55,
+      "Storage place conversion": 33,
+      "Over- or under-occupation of storage space": 31.80
+    },
+    "04/29/24": {
+      "Shipping plan": 3640,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 15312,
+      "Number of boxes converted": 44,
+      "Storage place conversion": 27,
+      "Over- or under-occupation of storage space": 25.80
+    },
+    "04/30/24": {
+      "Shipping plan": 3637,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 11675,
+      "Number of boxes converted": 34,
+      "Storage place conversion": 21,
+      "Over- or under-occupation of storage space": 19.80
+    },
+    "05/01/24": {
+      "Shipping plan": 3637,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 8038,
+      "Number of boxes converted": 23,
+      "Storage place conversion": 14,
+      "Over- or under-occupation of storage space": 12.80
+    },
+    "05/02/24": {
+      "Shipping plan": 3637,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 4401,
+      "Number of boxes converted": 13,
+      "Storage place conversion": 8,
+      "Over- or under-occupation of storage space": 6.80
+    },
+    "05/03/24": {
+      "Shipping plan": 3637,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 764,
+      "Number of boxes converted": 3,
+      "Storage place conversion": 2,
+      "Over- or under-occupation of storage space": 0.80
+    },
+    "05/04/24": {
+      "Shipping plan": 0,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 764,
+      "Number of boxes converted": 3,
+      "Storage place conversion": 2,
+      "Over- or under-occupation of storage space": 0.80
+    },
+    "05/05/24": {
+      "Shipping plan": 0,
+      "Devan Project": 0,
+      "Incoming plan": 24150,
+      "Inventory": 24914,
+      "Number of boxes converted": 72,
+      "Storage place conversion": 44,
+      "Over- or under-occupation of storage space": 42.80
+    },
+    "05/06/24": {
+      "Shipping plan": 3640,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 21274,
+      "Number of boxes converted": 61,
+      "Storage place conversion": 37,
+      "Over- or under-occupation of storage space": 35.80
+    },
+    "05/07/24": {
+      "Shipping plan": 3636,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 17638,
+      "Number of boxes converted": 51,
+      "Storage place conversion": 31,
+      "Over- or under-occupation of storage space": 29.80
+    },
+    "05/08/24": {
+      "Shipping plan": 3636,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 14002,
+      "Number of boxes converted": 41,
+      "Storage place conversion": 25,
+      "Over- or under-occupation of storage space": 23.80
+    },
+    "05/09/24": {
+      "Shipping plan": 3636,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 10366,
+      "Number of boxes converted": 30,
+      "Storage place conversion": 18,
+      "Over- or under-occupation of storage space": 16.80
+    },
+    "05/10/24": {
+      "Shipping plan": 3636,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 6730,
+      "Number of boxes converted": 20,
+      "Storage place conversion": 12,
+      "Over- or under-occupation of storage space": 10.80
+    },
+    "05/11/24": {
+      "Shipping plan": 0,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 6730,
+      "Number of boxes converted": 20,
+      "Storage place conversion": 12,
+      "Over- or under-occupation of storage space": 10.80
+    },
+    "05/12/24": {
+      "Shipping plan": 0,
+      "Devan Project": 0,
+      "Incoming plan": 22750,
+      "Inventory": 29480,
+      "Number of boxes converted": 85,
+      "Storage place conversion": 51,
+      "Over- or under-occupation of storage space": 49.80
+    },
+    "05/13/24": {
+      "Shipping plan": 3640,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 25840,
+      "Number of boxes converted": 74,
+      "Storage place conversion": 45,
+      "Over- or under-occupation of storage space": 43.80
+    },
+    "05/14/24": {
+      "Shipping plan": 3636,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 22204,
+      "Number of boxes converted": 64,
+      "Storage place conversion": 39,
+      "Over- or under-occupation of storage space": 37.80
+    },
+    "05/15/24": {
+      "Shipping plan": 3636,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 18568,
+      "Number of boxes converted": 54,
+      "Storage place conversion": 33,
+      "Over- or under-occupation of storage space": 31.80
+    },
+    "05/16/24": {
+      "Shipping plan": 3636,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 14932,
+      "Number of boxes converted": 43,
+      "Storage place conversion": 26,
+      "Over- or under-occupation of storage space": 24.80
+    },
+    "05/17/24": {
+      "Shipping plan": 3636,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 11296,
+      "Number of boxes converted": 33,
+      "Storage place conversion": 20,
+      "Over- or under-occupation of storage space": 18.80
+    },
+    "05/18/24": {
+      "Shipping plan": 0,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 11296,
+      "Number of boxes converted": 33,
+      "Storage place conversion": 20,
+      "Over- or under-occupation of storage space": 18.80
+    }
+  },
+  "05/20/24": {
+    "Shipping plan": 3640,
+    "Devan Project": 0,
+    "Incoming plan": 0,
+    "Inventory": 31106,
+    "Number of boxes converted": 89,
+    "Storage place conversion": 54,
+    "Over- or under-occupation of storage space": 52.80
+  },
+  "05/21/24": {
+    "Shipping plan": 3636,
+    "Devan Project": 0,
+    "Incoming plan": 0,
+    "Inventory": 27470,
+    "Number of boxes converted": 79,
+    "Storage place conversion": 48,
+    "Over- or under-occupation of storage space": 46.80
+  },
+  "05/22/24": {
+    "Shipping plan": 3636,
+    "Devan Project": 0,
+    "Incoming plan": 0,
+    "Inventory": 23834,
+    "Number of boxes converted": 69,
+    "Storage place conversion": 42,
+    "Over- or under-occupation of storage space": 40.80
+  },
+  "05/23/24": {
+    "Shipping plan": 3636,
+    "Devan Project": 0,
+    "Incoming plan": 0,
+    "Inventory": 20198,
+    "Number of boxes converted": 58,
+    "Storage place conversion": 35,
+    "Over- or under-occupation of storage space": 33.80
+  },
+  "05/24/24": {
+    "Shipping plan": 3636,
+    "Devan Project": 0,
+    "Incoming plan": 0,
+    "Inventory": 16562,
+    "Number of boxes converted": 48,
+    "Storage place conversion": 29,
+    "Over- or under-occupation of storage space": 27.80
+  },
+  "05/25/24": {
+    "Shipping plan": 0,
+    "Devan Project": 0,
+    "Incoming plan": 0,
+    "Inventory": 16562,
+    "Number of boxes converted": 48,
+    "Storage place conversion": 29,
+    "Over- or under-occupation of storage space": 27.80
+  },
+  "05/26/24": {
+    "Shipping plan": 0,
+    "Devan Project": 0,
+    "Incoming plan": 23800,
+    "Inventory": 40362,
+    "Number of boxes converted": 116,
+    "Storage place conversion": 70,
+    "Over- or under-occupation of storage space": 68.80
+  },
+  "05/27/24": {
+    "Shipping plan": 3640,
+    "Devan Project": 0,
+    "Incoming plan": 0,
+    "Inventory": 36722,
+    "Number of boxes converted": 105,
+    "Storage place conversion": 63,
+    "Over- or under-occupation of storage space": 61.80
+  },
+  "05/28/24": {
+    "Shipping plan": 3636,
+    "Devan Project": 0,
+    "Incoming plan": 0,
+    "Inventory": 33086,
+    "Number of boxes converted": 95,
+    "Storage place conversion": 57,
+    "Over- or under-occupation of storage space": 55.80
+  },
+  "05/29/24": {
+    "Shipping plan": 3636,
+    "Devan Project": 0,
+    "Incoming plan": 0,
+    "Inventory": 29450,
+    "Number of boxes converted": 85,
+    "Storage place conversion": 51,
+    "Over- or under-occupation of storage space": 49.80
+  },
+  "05/30/24": {
+    "Shipping plan": 3636,
+    "Devan Project": 0,
+    "Incoming plan": 0,
+    "Inventory": 25814,
+    "Number of boxes converted": 74,
+    "Storage place conversion": 45,
+    "Over- or under-occupation of storage space": 43.80
+  },
+  "05/31/24": {
+    "Shipping plan": 3636,
+    "Devan Project": 0,
+    "Incoming plan": 0,
+    "Inventory": 22178,
+    "Number of boxes converted": 64,
+    "Storage place conversion": 39,
+    "Over- or under-occupation of storage space": 37.80
+  },
+  "06/01/24": {
+    "Shipping plan": 0,
+    "Devan Project": 0,
+    "Incoming plan": 0,
+    "Inventory": 22178,
+    "Number of boxes converted": 64,
+    "Storage place conversion": 39,
+    "Over- or under-occupation of storage space": 37.80
+  },
+  "06/02/24": {
+    "Shipping plan": 0,
+    "Devan Project": 0,
+    "Incoming plan": 23800,
+    "Inventory": 45978,
+    "Number of boxes converted": 132,
+    "Storage place conversion": 80,
+    "Over- or under-occupation of storage space": 78.80
+  },
+  "06/03/24": {
+    "Shipping plan": 0,
+    "Devan Project": 0,
+    "Incoming plan": 0,
+    "Inventory": 45978,
+    "Number of boxes converted": 132,
+    "Storage place conversion": 80,
+    "Over- or under-occupation of storage space": 78.80
+  },
+  "06/04/24": {
+    "Shipping plan": 0,
+    "Devan Project": 0,
+    "Incoming plan": 0,
+    "Inventory": 45978,
+    "Number of boxes converted": 132,
+    "Storage place conversion": 80,
+    "Over- or under-occupation of storage space": 78.80
+  },
+  "06/05/24": {
+    "Shipping plan": 0,
+    "Devan Project": 0,
+    "Incoming plan": 0,
+    "Inventory": 45978,
+    "Number of boxes converted": 132,
+    "Storage place conversion": 80,
+    "Over- or under-occupation of storage space": 78.80
+  },
+  "06/06/24": {
+    "Shipping plan": 0,
+    "Devan Project": 0,
+    "Incoming plan": 0,
+    "Inventory": 45978,
+    "Number of boxes converted": 132,
+    "Storage place conversion": 80,
+    "Over- or under-occupation of storage space": 78.80
+  },
+  "06/07/24": {
+    "Shipping plan": 0,
+    "Devan Project": 0,
+    "Incoming plan": 0,
+    "Inventory": 45978,
+    "Number of boxes converted": 132,
+    "Storage place conversion": 80,
+    "Over- or under-occupation of storage space": 78.80
+  },
+  "06/08/24": {
+    "Shipping plan": 0,
+    "Devan Project": 0,
+    "Incoming plan": 0,
+    "Inventory": 45978,
+    "Number of boxes converted": 132,
+    "Storage place conversion": 80,
+    "Over- or under-occupation of storage space": 78.80
+  },
+  "06/09/24": {
+    "Shipping plan": 0,
+    "Devan Project": 0,
+    "Incoming plan": 23450,
+    "Inventory": 69428,
+    "Number of boxes converted": 199,
+    "Storage place conversion": 120,
+    "Over- or under-occupation of storage space": 118.80
+  },
+  "06/10/24": {
+    "Shipping plan": 0,
+    "Devan Project": 0,
+    "Incoming plan": 0,
+    "Inventory": 69428,
+    "Number of boxes converted": 199,
+    "Storage place conversion": 120,
+    "Over- or under-occupation of storage space": 118.80
+  },
+  "06/11/24": {
+    "Shipping plan": 0,
+    "Devan Project": 0,
+    "Incoming plan": 0,
+    "Inventory": 69428,
+    "Number of boxes converted": 199,
+    "Storage place conversion": 120,
+    "Over- or under-occupation of storage space": 118.80
+  },
+  "06/12/24": {
+    "Shipping plan": 0,
+    "Devan Project": 0,
+    "Incoming plan": 0,
+    "Inventory": 69428,
+    "Number of boxes converted": 199,
+    "Storage place conversion": 120,
+    "Over- or under-occupation of storage space": 118.80
+  },
+  "06/13/24": {
+    "Shipping plan": 0,
+    "Devan Project": 0,
+    "Incoming plan": 0,
+    "Inventory": 69428,
+    "Number of boxes converted": 199,
+    "Storage place conversion": 120,
+    "Over- or under-occupation of storage space": 118.80
+  },
+  "06/14/24": {
+    "Shipping plan": 0,
+    "Devan Project": 0,
+    "Incoming plan": 0,
+    "Inventory": 69428,
+    "Number of boxes converted": 199,
+    "Storage place conversion": 120,
+    "Over- or under-occupation of storage space": 118.80
+  },
+  "06/15/24": {
+    "Shipping plan": 0,
+    "Devan Project": 0,
+    "Incoming plan": 0,
+    "Inventory": 69428,
+    "Number of boxes converted": 199,
+    "Storage place conversion": 120,
+    "Over- or under-occupation of storage space": 118.80
+  },
+  "06/16/24": {
+    "Shipping plan": 0,
+    "Devan Project": 0,
+    "Incoming plan": 22400,
+    "Inventory": 91828,
+    "Number of boxes converted": 263,
+    "Storage place conversion": 158,
+    "Over- or under-occupation of storage space": 156.80
+  },
+  "06/17/24": {
+    "Shipping plan": 0,
+    "Devan Project": 0,
+    "Incoming plan": 0,
+    "Inventory": 91828,
+    "Number of boxes converted": 263,
+    "Storage place conversion": 158,
+    "Over- or under-occupation of storage space": 156.80
+  },
+  "06/18/24": {
+    "Shipping plan": 0,
+    "Devan Project": 0,
+    "Incoming plan": 0,
+    "Inventory": 91828,
+    "Number of boxes converted": 263,
+    "Storage place conversion": 158,
+    "Over- or under-occupation of storage space": 156.80
+  },
+  "06/19/24": {
+    "Shipping plan": 0,
+    "Devan Project": 0,
+    "Incoming plan": 0,
+    "Inventory": 91828,
+    "Number of boxes converted": 263,
+    "Storage place conversion": 158,
+    "Over- or under-occupation of storage space": 156.80
+  },
+  "06/20/24": {
+    "Shipping plan": 0,
+    "Devan Project": 0,
+    "Incoming plan": 0,
+    "Inventory": 91828,
+    "Number of boxes converted": 263,
+    "Storage place conversion": 158,
+    "Over- or under-occupation of storage space": 156.80
+  },
+  "06/21/24": {
+    "Shipping plan": 0,
+    "Devan Project": 0,
+    "Incoming plan": 0,
+    "Inventory": 91828,
+    "Number of boxes converted": 263,
+    "Storage place conversion": 158,
+    "Over- or under-occupation of storage space": 156.80
+  },
+  "06/22/24": {
+    "Shipping plan": 0,
+    "Devan Project": 0,
+    "Incoming plan": 0,
+    "Inventory": 91828,
+    "Number of boxes converted": 263,
+    "Storage place conversion": 158,
+    "Over- or under-occupation of storage space": 156.80
+  },
+  "06/23/24": {
+    "Shipping plan": 0,
+    "Devan Project": 0,
+    "Incoming plan": 22400,
+    "Inventory": 113878,
+    "Number of boxes converted": 326,
+    "Storage place conversion": 196,
+    "Over- or under-occupation of storage space": 194.80
+  },
+  "06/24/24": {
+    "Shipping plan": 0,
+    "Devan Project": 0,
+    "Incoming plan": 0,
+    "Inventory": 113878,
+    "Number of boxes converted": 326,
+    "Storage place conversion": 196,
+    "Over- or under-occupation of storage space": 194.80
+  },
+  "06/25/24": {
+    "Shipping plan": 0,
+    "Devan Project": 0,
+    "Incoming plan": 0,
+    "Inventory": 113878,
+    "Number of boxes converted": 326,
+    "Storage place conversion": 196,
+    "Over- or under-occupation of storage space": 194.80
+  },
+  "06/26/24": {
+    "Shipping plan": 0,
+    "Devan Project": 0,
+    "Incoming plan": 0,
+    "Inventory": 113878,
+    "Number of boxes converted": 326,
+    "Storage place conversion": 196,
+    "Over- or under-occupation of storage space": 194.80
+  },
+  "06/27/24": {
+    "Shipping plan": 0,
+    "Devan Project": 0,
+    "Incoming plan": 0,
+    "Inventory": 113878,
+    "Number of boxes converted": 326,
+    "Storage place conversion": 196,
+    "Over- or under-occupation of storage space": 194.80
+  },
+  "06/28/24": {
+    "Shipping plan": 0,
+    "Devan Project": 0,
+    "Incoming plan": 0,
+    "Inventory": 113878,
+    "Number of boxes converted": 326,
+    "Storage place conversion": 196,
+    "Over- or under-occupation of storage space": 194.80
+  },
+  "06/29/24": {
+    "Shipping plan": 0,
+    "Devan Project": 0,
+    "Incoming plan": 0,
+    "Inventory": 113878,
+    "Number of boxes converted": 326,
+    "Storage place conversion": 196,
+    "Over- or under-occupation of storage space": 194.80
+  },
+  "06/30/24": {
+    "Shipping plan": 0,
+    "Devan Project": 0,
+    "Incoming plan": 22400,
+    "Inventory": 136278,
+    "Number of boxes converted": 390,
+    "Storage place conversion": 234,
+    "Over- or under-occupation of storage space": 232.80
+  },
+  "07/01/24": {
+    "Shipping plan": 0,
+    "Devan Project": 0,
+    "Incoming plan": 0,
+    "Inventory": 136278,
+    "Number of boxes converted": 390,
+    "Storage place conversion": 234,
+    "Over- or under-occupation of storage space": 232.80
+  },
+  "07/02/24": {
+    "Shipping plan": 0,
+    "Devan Project": 0,
+    "Incoming plan": 0,
+    "Inventory": 136278,
+    "Number of boxes converted": 390,
+    "Storage place conversion": 234,
+    "Over- or under-occupation of storage space": 232.80
+  },
+  "07/03/24": {
+    "Shipping plan": 0,
+    "Devan Project": 0,
+    "Incoming plan": 0,
+    "Inventory": 136278,
+    "Number of boxes converted": 390,
+    "Storage place conversion": 234,
+    "Over- or under-occupation of storage space": 232.80
+  },
+  "07/04/24": {
+    "Shipping plan": 0,
+    "Devan Project": 0,
+    "Incoming plan": 0,
+    "Inventory": 136278,
+    "Number of boxes converted": 390,
+    "Storage place conversion": 234,
+    "Over- or under-occupation of storage space": 232.80
+  },
+  "07/05/24": {
+    "Shipping plan": 0,
+    "Devan Project": 0,
+    "Incoming plan": 0,
+    "Inventory": 136278,
+    "Number of boxes converted": 390,
+    "Storage place conversion": 234,
+    "Over- or under-occupation of storage space": 232.80
+  },
+  "07/06/24": {
+    "Shipping plan": 0,
+    "Devan Project": 0,
+    "Incoming plan": 0,
+    "Inventory": 136278,
+    "Number of boxes converted": 390,
+    "Storage place conversion": 234,
+    "Over- or under-occupation of storage space": 232.80
+  },
+  "2362742X": {
+    "03/29/24": {
+      "Shipping plan": 2512,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 0,
+      "Number of boxes converted": 0,
+      "Storage place conversion": 0,
+      "Over- or under-occupation of storage space": -1.20
+    },
+    "03/30/24": {
+      "Shipping plan": 0,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": -2512,
+      "Number of boxes converted": 0,
+      "Storage place conversion": 0,
+      "Over- or under-occupation of storage space": -1.20
+    },
+    "03/31/24": {
+      "Shipping plan": 0,
+      "Devan Project": 0,
+      "Incoming plan": 16250,
+      "Inventory": 13738,
+      "Number of boxes converted": 55,
+      "Storage place conversion": 33,
+      "Over- or under-occupation of storage space": 31.80
+    },
+    "04/01/24": {
+      "Shipping plan": 3195,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 10543,
+      "Number of boxes converted": 43,
+      "Storage place conversion": 26,
+      "Over- or under-occupation of storage space": 24.80
+    },
+    "04/02/24": {
+      "Shipping plan": 3191,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 7352,
+      "Number of boxes converted": 30,
+      "Storage place conversion": 18,
+      "Over- or under-occupation of storage space": 16.80
+    },
+    "04/03/24": {
+      "Shipping plan": 3191,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 4161,
+      "Number of boxes converted": 17,
+      "Storage place conversion": 11,
+      "Over- or under-occupation of storage space": 9.80
+    },
+    "04/04/24": {
+      "Shipping plan": 3191,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 970,
+      "Number of boxes converted": 4,
+      "Storage place conversion": 3,
+      "Over- or under-occupation of storage space": 1.80
+    },
+    "04/05/24": {
+      "Shipping plan": 3191,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": -2221,
+      "Number of boxes converted": 0,
+      "Storage place conversion": 0,
+      "Over- or under-occupation of storage space": -1.20
+    },
+    "04/06/24": {
+      "Shipping plan": 0,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": -2221,
+      "Number of boxes converted": 0,
+      "Storage place conversion": 0,
+      "Over- or under-occupation of storage space": -1.20
+    },
+    "04/07/24": {
+      "Shipping plan": 0,
+      "Devan Project": 0,
+      "Incoming plan": 16000,
+      "Inventory": 13779,
+      "Number of boxes converted": 56,
+      "Storage place conversion": 34,
+      "Over- or under-occupation of storage space": 32.80
+    },
+    "04/08/24": {
+      "Shipping plan": 3195,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 10584,
+      "Number of boxes converted": 43,
+      "Storage place conversion": 26,
+      "Over- or under-occupation of storage space": 24.80
+    },
+    "04/09/24": {
+      "Shipping plan": 3191,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 7393,
+      "Number of boxes converted": 30,
+      "Storage place conversion": 18,
+      "Over- or under-occupation of storage space": 16.80
+    },
+    "04/10/24": {
+      "Shipping plan": 3191,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 4202,
+      "Number of boxes converted": 17,
+      "Storage place conversion": 11,
+      "Over- or under-occupation of storage space": 9.80
+    },
+    "04/11/24": {
+      "Shipping plan": 3191,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 1011,
+      "Number of boxes converted": 5,
+      "Storage place conversion": 3,
+      "Over- or under-occupation of storage space": 1.80
+    },
+    "04/12/24": {
+      "Shipping plan": 3191,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": -2180,
+      "Number of boxes converted": 0,
+      "Storage place conversion": 0,
+      "Over- or under-occupation of storage space": -1.20
+    },
+    "04/13/24": {
+      "Shipping plan": 0,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": -2180,
+      "Number of boxes converted": 0,
+      "Storage place conversion": 0,
+      "Over- or under-occupation of storage space": -1.20
+    },
+    "04/14/24": {
+      "Shipping plan": 0,
+      "Devan Project": 0,
+      "Incoming plan": 13500,
+      "Inventory": 11320,
+      "Number of boxes converted": 46,
+      "Storage place conversion": 28,
+      "Over- or under-occupation of storage space": 26.80
+    },
+    "04/15/24": {
+      "Shipping plan": 3195,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 8125,
+      "Number of boxes converted": 33,
+      "Storage place conversion": 20,
+      "Over- or under-occupation of storage space": 18.80
+    },
+    "04/16/24": {
+      "Shipping plan": 3191,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 4934,
+      "Number of boxes converted": 20,
+      "Storage place conversion": 12,
+      "Over- or under-occupation of storage space": 10.80
+    },
+    "04/17/24": {
+      "Shipping plan": 3191,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 1743,
+      "Number of boxes converted": 7,
+      "Storage place conversion": 5,
+      "Over- or under-occupation of storage space": 3.80
+    },
+    "04/18/24": {
+      "Shipping plan": 3191,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": -1448,
+      "Number of boxes converted": 0,
+      "Storage place conversion": 0,
+      "Over- or under-occupation of storage space": -1.20
+    },
+    "04/19/24": {
+      "Shipping plan": 3191,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": -4639,
+      "Number of boxes converted": 0,
+      "Storage place conversion": 0,
+      "Over- or under-occupation of storage space": -1.20
+    },
+    "04/20/24": {
+      "Shipping plan": 0,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": -4639,
+      "Number of boxes converted": 0,
+      "Storage place conversion": 0,
+      "Over- or under-occupation of storage space": -1.20
+    },
+    "04/21/24": {
+      "Shipping plan": 0,
+      "Devan Project": 0,
+      "Incoming plan": 15250,
+      "Inventory": 10611,
+      "Number of boxes converted": 43,
+      "Storage place conversion": 26,
+      "Over- or under-occupation of storage space": 24.80
+    },
+    "04/22/24": {
+      "Shipping plan": 3195,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 7416,
+      "Number of boxes converted": 30,
+      "Storage place conversion": 18,
+      "Over- or under-occupation of storage space": 16.80
+    },
+    "04/23/24": {
+      "Shipping plan": 3191,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 4225,
+      "Number of boxes converted": 17,
+      "Storage place conversion": 11,
+      "Over- or under-occupation of storage space": 9.80
+    },
+    "04/24/24": {
+      "Shipping plan": 3191,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 1034,
+      "Number of boxes converted": 5,
+      "Storage place conversion": 3,
+      "Over- or under-occupation of storage space": 1.80
+    },
+    "04/25/24": {
+      "Shipping plan": 3191,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": -2157,
+      "Number of boxes converted": 0,
+      "Storage place conversion": 0,
+      "Over- or under-occupation of storage space": -1.20
+    },
+    "04/26/24": {
+      "Shipping plan": 3191,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": -5348,
+      "Number of boxes converted": 0,
+      "Storage place conversion": 0,
+      "Over- or under-occupation of storage space": -1.20
+    },
+    "04/27/24": {
+      "Shipping plan": 0,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": -5348,
+      "Number of boxes converted": 0,
+      "Storage place conversion": 0,
+      "Over- or under-occupation of storage space": -1.20
+    },
+    "04/28/24": {
+      "Shipping plan": 0,
+      "Devan Project": 0,
+      "Incoming plan": 15250,
+      "Inventory": 9902,
+      "Number of boxes converted": 40,
+      "Storage place conversion": 24,
+      "Over- or under-occupation of storage space": 22.80
+    },
+    "04/29/24": {
+      "Shipping plan": 2436,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 7466,
+      "Number of boxes converted": 30,
+      "Storage place conversion": 18,
+      "Over- or under-occupation of storage space": 16.80
+    },
+    "04/30/24": {
+      "Shipping plan": 2433,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 5033,
+      "Number of boxes converted": 21,
+      "Storage place conversion": 13,
+      "Over- or under-occupation of storage space": 11.80
+    },
+    "05/01/24": {
+      "Shipping plan": 2433,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 2600,
+      "Number of boxes converted": 11,
+      "Storage place conversion": 7,
+      "Over- or under-occupation of storage space": 5.80
+    },
+    "05/02/24": {
+      "Shipping plan": 2433,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 167,
+      "Number of boxes converted": 1,
+      "Storage place conversion": 1,
+      "Over- or under-occupation of storage space": -0.20
+    },
+    "05/03/24": {
+      "Shipping plan": 2433,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": -2266,
+      "Number of boxes converted": 0,
+      "Storage place conversion": 0,
+      "Over- or under-occupation of storage space": -1.20
+    },
+    "05/04/24": {
+      "Shipping plan": 0,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": -2266,
+      "Number of boxes converted": 0,
+      "Storage place conversion": 0,
+      "Over- or under-occupation of storage space": -1.20
+    },
+    "05/05/24": {
+      "Shipping plan": 0,
+      "Devan Project": 0,
+      "Incoming plan": 15250,
+      "Inventory": 12984,
+      "Number of boxes converted": 52,
+      "Storage place conversion": 32,
+      "Over- or under-occupation of storage space": 30.80
+    },
+    "05/06/24": {
+      "Shipping plan": 2434,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 10550,
+      "Number of boxes converted": 43,
+      "Storage place conversion": 26,
+      "Over- or under-occupation of storage space": 24.80
+    },
+    "05/07/24": {
+      "Shipping plan": 2433,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 8117,
+      "Number of boxes converted": 33,
+      "Storage place conversion": 20,
+      "Over- or under-occupation of storage space": 18.80
+    },
+    "05/08/24": {
+      "Shipping plan": 2433,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 5684,
+      "Number of boxes converted": 23,
+      "Storage place conversion": 14,
+      "Over- or under-occupation of storage space": 12.80
+    },
+    "05/09/24": {
+      "Shipping plan": 2433,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 3251,
+      "Number of boxes converted": 14,
+      "Storage place conversion": 9,
+      "Over- or under-occupation of storage space": 7.80
+    },
+    "05/10/24": {
+      "Shipping plan": 2433,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 818,
+      "Number of boxes converted": 4,
+      "Storage place conversion": 3,
+      "Over- or under-occupation of storage space": 1.80
+    },
+    "05/11/24": {
+      "Shipping plan": 0,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 818,
+      "Number of boxes converted": 4,
+      "Storage place conversion": 3,
+      "Over- or under-occupation of storage space": 1.80
+    },
+    "05/12/24": {
+      "Shipping plan": 0,
+      "Devan Project": 0,
+      "Incoming plan": 15250,
+      "Inventory": 16068,
+      "Number of boxes converted": 65,
+      "Storage place conversion": 39,
+      "Over- or under-occupation of storage space": 37.80
+    },
+    "05/13/24": {
+      "Shipping plan": 2434,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 13634,
+      "Number of boxes converted": 55,
+      "Storage place conversion": 33,
+      "Over- or under-occupation of storage space": 31.80
+    },
+    "05/14/24": {
+      "Shipping plan": 2433,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 11201,
+      "Number of boxes converted": 45,
+      "Storage place conversion": 27,
+      "Over- or under-occupation of storage space": 25.80
+    },
+    "05/15/24": {
+      "Shipping plan": 2433,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 8768,
+      "Number of boxes converted": 36,
+      "Storage place conversion": 22,
+      "Over- or under-occupation of storage space": 20.80
+    },
+    "05/16/24": {
+      "Shipping plan": 2433,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 6335,
+      "Number of boxes converted": 26,
+      "Storage place conversion": 16,
+      "Over- or under-occupation of storage space": 14.80
+    },
+    "05/17/24": {
+      "Shipping plan": 2433,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 3902,
+      "Number of boxes converted": 16,
+      "Storage place conversion": 10,
+      "Over- or under-occupation of storage space": 8.80
+    },
+    "05/18/24": {
+      "Shipping plan": 0,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 3902,
+      "Number of boxes converted": 16,
+      "Storage place conversion": 10,
+      "Over- or under-occupation of storage space": 8.80
+    },
+    "05/19/24": {
+      "Shipping plan": 0,
+      "Devan Project": 0,
+      "Incoming plan": 16500,
+      "Inventory": 20402,
+      "Number of boxes converted": 82,
+      "Storage place conversion": 50,
+      "Over- or under-occupation of storage space": 48.80
+    },
+    "05/20/24": {
+      "Shipping plan": 2434,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 17968,
+      "Number of boxes converted": 72,
+      "Storage place conversion": 44,
+      "Over- or under-occupation of storage space": 42.80
+    },
+    "05/21/24": {
+      "Shipping plan": 2433,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 15535,
+      "Number of boxes converted": 63,
+      "Storage place conversion": 38,
+      "Over- or under-occupation of storage space": 36.80
+    },
+    "05/22/24": {
+      "Shipping plan": 2433,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 13102,
+      "Number of boxes converted": 53,
+      "Storage place conversion": 32,
+      "Over- or under-occupation of storage space": 30.80
+    },
+    "05/23/24": {
+      "Shipping plan": 2433,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 10669,
+      "Number of boxes converted": 43,
+      "Storage place conversion": 26,
+      "Over- or under-occupation of storage space": 24.80
+    },
+    "05/24/24": {
+      "Shipping plan": 2433,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 8236,
+      "Number of boxes converted": 33,
+      "Storage place conversion": 20,
+      "Over- or under-occupation of storage space": 18.80
+    },
+    "05/25/24": {
+      "Shipping plan": 0,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 8236,
+      "Number of boxes converted": 33,
+      "Storage place conversion": 20,
+      "Over- or under-occupation of storage space": 18.80
+    },
+    "05/26/24": {
+      "Shipping plan": 0,
+      "Devan Project": 0,
+      "Incoming plan": 16500,
+      "Inventory": 24736,
+      "Number of boxes converted": 99,
+      "Storage place conversion": 60,
+      "Over- or under-occupation of storage space": 58.80
+    },
+    "05/27/24": {
+      "Shipping plan": 2434,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 22302,
+      "Number of boxes converted": 90,
+      "Storage place conversion": 54,
+      "Over- or under-occupation of storage space": 52.80
+    },
+    "05/28/24": {
+      "Shipping plan": 2433,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 19869,
+      "Number of boxes converted": 80,
+      "Storage place conversion": 48,
+      "Over- or under-occupation of storage space": 46.80
+    },
+    "05/29/24": {
+      "Shipping plan": 2433,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 17436,
+      "Number of boxes converted": 70,
+      "Storage place conversion": 42,
+      "Over- or under-occupation of storage space": 40.80
+    },
+    "05/30/24": {
+      "Shipping plan": 2433,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 15003,
+      "Number of boxes converted": 61,
+      "Storage place conversion": 37,
+      "Over- or under-occupation of storage space": 35.80
+    },
+    "05/31/24": {
+      "Shipping plan": 2433,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 12570,
+      "Number of boxes converted": 51,
+      "Storage place conversion": 31,
+      "Over- or under-occupation of storage space": 29.80
+    },
+    "06/01/24": {
+      "Shipping plan": 0,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 12570,
+      "Number of boxes converted": 51,
+      "Storage place conversion": 31,
+      "Over- or under-occupation of storage space": 29.80
+    },
+    "06/02/24": {
+      "Shipping plan": 0,
+      "Devan Project": 0,
+      "Incoming plan": 16250,
+      "Inventory": 28820,
+      "Number of boxes converted": 116,
+      "Storage place conversion": 70,
+      "Over- or under-occupation of storage space": 68.80
+    },
+    "06/03/24": {
+      "Shipping plan": 0,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 28820,
+      "Number of boxes converted": 116,
+      "Storage place conversion": 70,
+      "Over- or under-occupation of storage space": 68.80
+    },
+    "06/04/24": {
+      "Shipping plan": 0,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 28820,
+      "Number of boxes converted": 116,
+      "Storage place conversion": 70,
+      "Over- or under-occupation of storage space": 68.80
+    },
+    "06/05/24": {
+      "Shipping plan": 0,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 28820,
+      "Number of boxes converted": 116,
+      "Storage place conversion": 70,
+      "Over- or under-occupation of storage space": 68.80
+    },
+    "06/06/24": {
+      "Shipping plan": 0,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 28820,
+      "Number of boxes converted": 116,
+      "Storage place conversion": 70,
+      "Over- or under-occupation of storage space": 68.80
+    },
+    "06/07/24": {
+      "Shipping plan": 0,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 28820,
+      "Number of boxes converted": 116,
+      "Storage place conversion": 70,
+      "Over- or under-occupation of storage space": 68.80
+    },
+    "06/08/24": {
+      "Shipping plan": 0,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 28820,
+      "Number of boxes converted": 116,
+      "Storage place conversion": 70,
+      "Over- or under-occupation of storage space": 68.80
+    },
+    "06/09/24": {
+      "Shipping plan": 0,
+      "Devan Project": 0,
+      "Incoming plan": 16500,
+      "Inventory": 45320,
+      "Number of boxes converted": 182,
+      "Storage place conversion": 110,
+      "Over- or under-occupation of storage space": 108.80
+    },
+    "06/10/24": {
+      "Shipping plan": 0,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 45320,
+      "Number of boxes converted": 182,
+      "Storage place conversion": 110,
+      "Over- or under-occupation of storage space": 108.80
+    },
+    "06/11/24": {
+      "Shipping plan": 0,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 45320,
+      "Number of boxes converted": 182,
+      "Storage place conversion": 110,
+      "Over- or under-occupation of storage space": 108.80
+    },
+    "06/12/24": {
+      "Shipping plan": 0,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 45320,
+      "Number of boxes converted": 182,
+      "Storage place conversion": 110,
+      "Over- or under-occupation of storage space": 108.80
+    },
+    "06/13/24": {
+      "Shipping plan": 0,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 45320,
+      "Number of boxes converted": 182,
+      "Storage place conversion": 110,
+      "Over- or under-occupation of storage space": 108.80
+    },
+    "06/14/24": {
+      "Shipping plan": 0,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 45320,
+      "Number of boxes converted": 182,
+      "Storage place conversion": 110,
+      "Over- or under-occupation of storage space": 108.80
+    },
+    "06/15/24": {
+      "Shipping plan": 0,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 45320,
+      "Number of boxes converted": 182,
+      "Storage place conversion": 110,
+      "Over- or under-occupation of storage space": 108.80
+    },
+    "06/16/24": {
+      "Shipping plan": 0,
+      "Devan Project": 0,
+      "Incoming plan": 15500,
+      "Inventory": 60820,
+      "Number of boxes converted": 244,
+      "Storage place conversion": 147,
+      "Over- or under-occupation of storage space": 145.80
+    },
+    "06/17/24": {
+      "Shipping plan": 0,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 60820,
+      "Number of boxes converted": 244,
+      "Storage Abigail conversion": 147,
+      "Over- or under-occupation of storage space": 145.80
+    },
+    "06/18/24": {
+      "Shipping plan": 0,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 60820,
+      "Number of boxes converted": 244,
+      "Storage place conversion": 147,
+      "Over- or under-occupation of storage space": 145.80
+    },
+    "06/19/24": {
+      "Shipping plan": 0,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 60820,
+      "Number of boxes converted": 244,
+      "Storage place conversion": 147,
+      "Over- or under-occupation of storage space": 145.80
+    },
+    "06/20/24": {
+      "Shipping plan": 0,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 60820,
+      "Number of boxes converted": 244,
+      "Storage place conversion": 147,
+      "Over- or under-occupation of storage space": 145.80
+    },
+    "06/21/24": {
+      "Shipping plan": 0,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 60820,
+      "Number of boxes converted": 244,
+      "Storage place conversion": 147,
+      "Over- or under-occupation of storage space": 145.80
+    },
+    "06/22/24": {
+      "Shipping plan": 0,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 60820,
+      "Number of boxes converted": 244,
+      "Storage place conversion": 147,
+      "Over- or under-occupation of storage space": 145.80
+    },
+    "06/23/24": {
+      "Shipping plan": 0,
+      "Devan Project": 0,
+      "Incoming plan": 15250,
+      "Inventory": 76070,
+      "Number of boxes converted": 305,
+      "Storage place conversion": 183,
+      "Over- or under-occupation of storage space": 181.80
+    },
+    "06/24/24": {
+      "Shipping plan": 0,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 76070,
+      "Number of boxes converted": 305,
+      "Storage place conversion": 183,
+      "Over- or under-occupation of storage space": 181.80
+    },
+    "06/25/24": {
+      "Shipping plan": 0,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 76070,
+      "Number of boxes converted": 305,
+      "Storage place conversion": 183,
+      "Over- or under-occupation of storage space": 181.80
+    },
+    "06/26/24": {
+      "Shipping plan": 0,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 76070,
+      "Number of boxes converted": 305,
+      "Storage place conversion": 183,
+      "Over- or under-occupation of storage space": 181.80
+    },
+    "06/27/24": {
+      "Shipping plan": 0,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 76070,
+      "Number of boxes converted": 305,
+      "Storage place conversion": 183,
+      "Over- or under-occupation of storage space": 181.80
+    },
+    "06/28/24": {
+      "Shipping plan": 0,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 76070,
+      "Number of boxes converted": 305,
+      "Storage place conversion": 183,
+      "Over- or under-occupation of storage space": 181.80
+    },
+    "06/29/24": {
+      "Shipping plan": 0,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 76070,
+      "Number of boxes converted": 305,
+      "Storage place conversion": 183,
+      "Over- or under-occupation of storage space": 181.80
+    },
+    "06/30/24": {
+      "Shipping plan": 0,
+      "Devan Project": 0,
+      "Incoming plan": 15500,
+      "Inventory": 91570,
+      "Number of boxes converted": 367,
+      "Storage place conversion": 221,
+      "Over- or under-occupation of storage space": 219.80
+    },
+    "07/01/24": {
+      "Shipping plan": 0,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 91570,
+      "Number of boxes converted": 367,
+      "Storage place conversion": 221,
+      "Over- or under-occupation of storage space": 219.80
+    },
+    "07/02/24": {
+      "Shipping plan": 0,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 91570,
+      "Number of boxes converted": 367,
+      "Storage place conversion": 221,
+      "Over- or under-occupation of storage space": 219.80
+    },
+    "07/03/24": {
+      "Shipping plan": 0,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 91570,
+      "Number of boxes converted": 367,
+      "Storage place conversion": 221,
+      "Over- or under-occupation of storage space": 219.80
+    },
+    "07/04/24": {
+      "Shipping plan": 0,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 91570,
+      "Number of boxes converted": 367,
+      "Storage place conversion": 221,
+      "Over- or under-occupation of storage space": 219.80
+    },
+    "07/05/24": {
+      "Shipping plan": 0,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 91570,
+      "Number of boxes converted": 367,
+      "Storage place conversion": 221,
+      "Over- or under-occupation of storage space": 219.80
+    },
+    "07/06/24": {
+      "Shipping plan": 0,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 91570,
+      "Number of boxes converted": 367,
+      "Storage place conversion": 221,
+      "Over- or under-occupation of storage space": 219.80
+    }
+  },
+  "2362743X": {
+    "03/29/24": {
+      "Shipping plan": 0,
+      "Devan Project": 0,
+      "Incoming plan": 0,
+      "Inventory": 0,
+      "Number of boxes converted": 0,
+      "Storage place conversion": 0,
+      "Over- or under-occupation of storage space": -1.20
+    }
+  }
+}
